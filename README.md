@@ -17,8 +17,7 @@ Go · Node.js · REST/gRPC APIs · PostgreSQL · MongoDB · SQLite · Redis
 Next.js (SSR) · React · TypeScript (strict) · React Native · Astro · Tailwind/DaisyUI
 
 **AI / ML in production**
-RAG pipelines · Weaviate (vector search) · LLM orchestration & tool use ·
-bge-m3 embeddings · parent-child chunking · grounding & citation systems
+RAG pipelines · Weaviate (vector search) · LLM orchestration & tool use 
 
 **Cloud, edge & DevOps**
 Cloudflare Workers (Hono.js) · Docker · GitHub Actions · Ansible · Linux
